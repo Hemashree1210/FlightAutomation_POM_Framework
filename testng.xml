@@ -1,0 +1,8 @@
+
+<suite name="Travel Suite">
+    <test name="Flight Automation">
+        <classes>
+            <class name="test.FlightBookingTest"/>
+        </classes>
+    </test>
+</suite>
